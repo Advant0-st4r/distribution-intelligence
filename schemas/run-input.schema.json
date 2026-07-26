@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Distribution Intelligence Run Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["keyword_input"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "keyword_input": {"type": "object"},
+    "signal_records": {"type": "array", "items": {"$ref": "signal-record.schema.json"}},
+    "channel": {"enum": ["reddit", "discord", "github", "hackernews", "linkedin"]},
+    "interaction_type": {"enum": ["public_contribution", "diagnostic_reply", "permissioned_dm", "artifact_offer", "no_contact"]},
+    "useful_contribution": {"type": "string"}
+  }
+}

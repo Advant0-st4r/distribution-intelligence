@@ -1,0 +1,33 @@
+{
+  "run_id": "devops-context-loss-pilot",
+  "keyword_input": {
+    "problem": "Engineering context loss",
+    "target": {
+      "roles": ["SRE", "platform engineer"],
+      "environments": ["Kubernetes", "terminal-heavy debugging"]
+    },
+    "max_queries": 5
+  },
+  "signal_records": [
+    {
+      "source_platform": "Reddit",
+      "source_url": "https://example.invalid/thread",
+      "exact_pain_quote": "I finally found the command in history, but I had no idea which of the six attempts actually fixed the deployment again.",
+      "speaker_role_explicit": "SRE",
+      "technical_environment": ["terminal", "Kubernetes deployment"],
+      "problem_cluster": "debugging entropy",
+      "recurring_problem": "yes",
+      "time_or_risk_cost": "Repeated deployment investigation",
+      "current_workaround": "shell history",
+      "existing_solution_failure": "history preserves commands but not causal reasoning",
+      "tool_seeking": "unclear",
+      "outreach_surface": "public thread",
+      "signal_score": 8,
+      "explicit_evidence": ["The quote states six attempts and uncertainty about the effective fix"],
+      "inferences": []
+    }
+  ],
+  "channel": "reddit",
+  "interaction_type": "diagnostic_reply",
+  "useful_contribution": "separate command recovery from causal recovery; shell history solves only the first"
+}

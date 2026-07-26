@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SignalRecord",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["source_platform", "source_url", "exact_pain_quote", "problem_cluster", "recurring_problem", "tool_seeking"],
+  "properties": {
+    "source_platform": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "format": "uri"},
+    "exact_pain_quote": {"type": "string", "minLength": 3},
+    "technical_environment": {"type": "array", "items": {"type": "string"}},
+    "problem_cluster": {"type": "string", "minLength": 1},
+    "recurring_problem": {"enum": ["yes", "no", "unclear"]},
+    "tool_seeking": {"enum": ["yes", "no", "unclear"]},
+    "signal_score": {"type": "integer", "minimum": 1, "maximum": 10},
+    "explicit_evidence": {"type": "array", "items": {"type": "string"}},
+    "inferences": {"type": "array", "items": {"type": "string"}}
+  }
+}

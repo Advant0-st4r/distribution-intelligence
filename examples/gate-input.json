@@ -1,0 +1,33 @@
+{
+  "current_objective": "Validate whether context-loss signals can produce useful technical conversations",
+  "dominant_bottleneck": "Weak source qualification",
+  "candidate_executables": [
+    {
+      "candidate_id": "bounded-search-batch",
+      "name": "Run five exact-phrase searches and qualify the first twenty-five results",
+      "mandatory_gate": {
+        "directly_advances_current_objective": true,
+        "concrete_output_exists": true,
+        "independently_completable": true,
+        "current_inputs_are_sufficient_or_obtainable": true,
+        "definition_of_done_is_testable": true,
+        "evidence_will_be_created": true,
+        "not_duplicate_of_existing_asset": true,
+        "not_premature_architecture": true,
+        "smaller_valid_unit_does_not_exist": true
+      },
+      "score_inputs": {
+        "leverage": 9,
+        "bottleneck_removal": 9,
+        "downstream_unlock": 8,
+        "compounding_value": 7,
+        "evidence_value": 9,
+        "time_to_value": 8,
+        "dependency_reduction": 7,
+        "scope_risk": 1,
+        "uncertainty_penalty": 1,
+        "maintenance_burden": 0
+      }
+    }
+  ]
+}
